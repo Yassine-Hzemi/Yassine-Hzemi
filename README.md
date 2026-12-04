@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Yassine Hzemi, AI & Data Engineer. I design agentic and multi-agent systems, RAG pipelines and data platforms that turn requests into finished work. Based in Tunis, Tunisia, working at Qualipro.">
+<img src="assets/banner.svg" width="100%" alt="Yassine Hzemi, AI & Data Engineer. I design agentic and multi-agent systems, RAG pipelines and data platforms that turn requests into finished work. Based in Tunis, Tunisia.">
 
 <p>
   <a href="https://www.linkedin.com/in/yassine-hzemi/"><img src="https://img.shields.io/badge/LinkedIn-yassine--hzemi-19F2D0?style=for-the-badge&labelColor=0A0C0F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzE5RjJEMCI%2BPHBhdGggZD0iTTQgOWgzLjV2MTFINHpNNS43NSAzLjVhMiAyIDAgMSAxIDAgNCAyIDIgMCAwIDEgMC00ek05LjUgOWgzLjR2MS42Yy41LS45IDEuNy0xLjkgMy42LTEuOSAzLjYgMCA0LjMgMi4zIDQuMyA1LjRWMjBoLTMuNXYtNS4yYzAtMS4zIDAtMi45LTEuOC0yLjlzLTIuMSAxLjQtMi4xIDIuOFYyMEg5LjV6Ii8%2BPC9zdmc%2B" alt="LinkedIn: yassine-hzemi"></a>
@@ -7,7 +7,7 @@
 
 ## About me
 
-I'm an AI and data engineer in Tunis, working at **Qualipro**. I design and build agentic AI: multi-agent systems where specialised agents plan, retrieve, call tools and check each other's work; RAG pipelines that ground answers in live business data; and the data platforms and safeguards around them.
+I'm an AI and data engineer in Tunis, currently working at **Qualipro**. I design and build agentic AI: multi-agent systems where specialised agents plan, retrieve, call tools and check each other's work; RAG pipelines that ground answers in live business data; and the data platforms and safeguards around them.
 
 I hold an engineering degree in Computer Engineering, specialising in Data Science and AI. Before moving into AI, I built web and backend applications in Java, Angular, Node.js and Spring Boot.
 
