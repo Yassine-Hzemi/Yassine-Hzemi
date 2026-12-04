@@ -7,7 +7,7 @@
 
 ## About me
 
-I'm an AI and data engineer in Tunis, currently working at **Qualipro**. I design and build agentic AI: multi-agent systems where specialised agents plan, retrieve, call tools and check each other's work; RAG pipelines that ground answers in live business data; and the data platforms and safeguards around them.
+I'm an AI and data engineer in Tunis, currently working at **Qualipro**. I design and build agentic AI and multi-agent systems where specialised agents plan, retrieve, call tools and check each other's work; RAG pipelines that ground answers in live business data; and the data platforms and safeguards around them.
 
 I hold an engineering degree in Computer Engineering, specialising in Data Science and AI. Before moving into AI, I built web and backend applications in Java, Angular, Node.js and Spring Boot.
 
