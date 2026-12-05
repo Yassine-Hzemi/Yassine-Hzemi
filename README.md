@@ -7,7 +7,7 @@
 
 ## About me
 
-I'm an AI and data engineer in Tunis, currently working at **Qualipro**. I design and build agentic AI and multi-agent systems where specialised agents plan, retrieve, call tools and check each other's work; RAG pipelines that ground answers in live business data; and the data platforms and safeguards around them.
+I'm an AI and data engineer in Tunis, currently working at **Qualipro** as a Technical Operational Excellence Specialist, where I take agentic systems from prototype to production. I design and build agentic AI: multi-agent systems where specialised agents plan, retrieve, call tools and check each other's work; RAG pipelines that ground answers in live business data; and the data platforms and safeguards around them.
 
 I hold an engineering degree in Computer Engineering, specialising in Data Science and AI. Before moving into AI, I built web and backend applications in Java, Angular, Node.js and Spring Boot.
 
@@ -65,7 +65,9 @@ Most of this work lives in private repositories, so each card explains what the 
 
 **Technical Operational Excellence Specialist**, Qualipro by Imagine Human, Tunis<br>
 <sub>Oct 2026 to now</sub>
-- Design and ship agentic systems from prototype to deployment: a multi-agent generation service, an agentic RAG assistant, an AI data-matching API and email triage.
+- **Multi-agent generation service** (.NET 10, C#): turns a plain-language request into a ready-to-use form, audit checklist, document or action plan. A small model routes the request, a larger one generates JSON validated against a schema built for that request, and the result streams in over SSE with prompt caching.
+- **Agentic RAG assistant** over live business data: answers questions in plain language and builds dashboards through a tool-calling agent loop on **MCP** servers, always with the signed-in user's own permissions.
+- **AI integration and automation**: a data-matching API between two systems (ASP.NET Core, SQL Server) that tries exact, fuzzy and cached matches before the LLM, has a second pass confirm each answer and made repeat syncs 5x faster; plus Outlook email triage (Flask, Microsoft Graph) with human review below a confidence threshold.
 
 **AI Engineer (intern)**, Qualipro by Imagine Human, Tunis<br>
 <sub>Mar 2026 to Jul 2026</sub>
